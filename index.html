@@ -8,7 +8,7 @@
 <link rel="icon" href="data:,">
 <title>JATC Meeting | Ironworkers Apprenticeship</title>
 <style>
-:root{color-scheme:light;--ink:#17282e;--muted:#4f5c5d;--paper:#f7f6f1;--line:#dddcd4;--rust:#a63c22;--orange:#ff875b;--navy:#102f48;--teal:#076874;--white:#fff;--wide:1260px}
+:root{color-scheme:light;--ink:#17282e;--muted:#4f5c5d;--paper:#f4f5f6;--line:#d0d4d8;--rust:#8e3b2e;--orange:#ff875b;--navy:#142d42;--surface-muted:#f2f3f5;--slate:#465464;--attention:#993b2e;--followup:#795119;--complete:#245744;--teal:#076874;--white:#fff;--wide:1260px}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-padding-top:18px}
 body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 "Segoe UI",Arial,sans-serif}
@@ -25,7 +25,7 @@ button{cursor:pointer}
 .site-head{background:#122125;color:#fff}
 .head-row{min-height:68px;display:flex;justify-content:space-between;align-items:center;gap:20px}
 .identity{display:flex;align-items:center;gap:11px;text-decoration:none;line-height:1.1}
-.mark{width:34px;height:34px;background:#ef825c;color:#17282e;display:grid;place-items:center;font-weight:900;letter-spacing:-.12em;padding-right:2px}
+.mark{width:34px;height:34px;background:#fff;color:#142d42;display:grid;place-items:center;font-weight:900;letter-spacing:-.12em;padding-right:2px}
 .identity strong{display:block;font-size:15px;letter-spacing:.035em}
 .identity small{color:#c5ccca;font-size:11px}
 .head-row nav{display:flex;align-items:center;gap:24px;font-size:14px}
@@ -40,15 +40,15 @@ button{cursor:pointer}
 .hero h1{max-width:790px;font-family:"Arial Narrow","Segoe UI",sans-serif;font-size:clamp(45px,6.7vw,94px);font-weight:850;letter-spacing:-.067em;line-height:.98}
 .hero p{max-width:52ch;margin-top:19px;font-size:clamp(16px,1.6vw,20px);color:#f1f3f0;text-wrap:pretty}
 .eyebrow{font-size:12px;font-weight:790;letter-spacing:.12em;text-transform:uppercase;color:var(--rust)}
-.hero .eyebrow{color:#ff9f7d;margin-bottom:11px}
+.hero .eyebrow{color:#f0f1f3;margin-bottom:11px}
 .actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:22px}
 .btn{min-height:42px;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid #bcc7c9;border-radius:4px;background:#fff;color:#173346;text-decoration:none;font-size:14px;font-weight:740;padding:8px 13px;text-align:center}
-.btn:hover{background:#e9f2f3}
+.btn:hover{background:var(--surface-muted)}
 .btn.primary{background:var(--navy);border-color:var(--navy);color:white}
 .btn.primary:hover{background:#1c5266}
 .hero .btn{padding-inline:15px;border-color:#b8bdba;color:#fff;background:#15262dbd}
-.hero .btn.primary{background:var(--orange);color:#212824;border-color:var(--orange)}
-.hero .btn.primary:hover{background:#ffad8d}
+.hero .btn.primary{background:#fff;color:var(--navy);border-color:#fff}
+.hero .btn.primary:hover{background:#e6e8ea}
 .section{padding-block:47px 45px}
 .section h2{font-size:clamp(29px,3.65vw,48px);letter-spacing:-.047em}
 .intro{display:flex;align-items:end;justify-content:space-between;flex-wrap:wrap;gap:10px 24px;margin-bottom:19px}
@@ -73,12 +73,12 @@ button{cursor:pointer}
 .text-button{border:0;border-bottom:1px solid #81adb5;background:none;color:#075268;padding:3px 0;font-size:14px;font-weight:740;text-align:left}
 .text-button:hover{border-color:currentColor}
 .course .text-button{margin-top:auto}
-.trace{background:#eaf0f1;border-block:1px solid #d2dfe3}
+.trace{background:var(--surface-muted);border-block:1px solid var(--line)}
 .trace .eyebrow{color:#0c5967;margin-bottom:3px}
-.portal-frame{border:1px solid #c0d1d9;border-radius:8px;background:#f4f7fa;overflow:hidden}
+.portal-frame{border:1px solid #c0d1d9;border-radius:8px;background:var(--surface-muted);overflow:hidden}
 .portal-head{padding:11px 15px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:7px;background:#102f48;color:white}
 .portal-head strong{font-size:15px}
-.portal-label{font-size:11px;font-weight:750;background:#fff3de;color:#714815;border-radius:20px;padding:3px 8px;white-space:nowrap}
+.portal-label{font-size:11px;font-weight:700;background:#fff;color:#394959;border:1px solid var(--line);border-radius:4px;padding:3px 8px;white-space:nowrap}
 .portal-body{padding:17px}
 .portal-context{display:flex;justify-content:space-between;align-items:end;gap:9px 20px;flex-wrap:wrap;margin-bottom:12px}
 .portal-context h3{font-size:25px;letter-spacing:-.026em}
@@ -98,8 +98,8 @@ button{cursor:pointer}
 .record-actions{display:flex;justify-content:flex-end;align-items:center;gap:6px;flex-wrap:wrap}
 .record-actions .btn{min-height:34px;padding:5px 8px;font-size:12px}
 .record-actions button:disabled{opacity:.62;cursor:default}
-.status{background:#e2f1ed;color:#135a48;border-radius:99px;padding:3px 8px;font-size:11px;font-weight:750}
-.feedback{padding:8px 10px;background:#e3f3eb;color:#185943;border-radius:5px;margin:10px 0}
+.status{background:var(--surface-muted);color:#135a48;border-radius:99px;padding:3px 8px;font-size:11px;font-weight:750}
+.feedback{padding:8px 10px;background:var(--surface-muted);color:#185943;border-radius:5px;margin:10px 0}
 .portal-guides{display:flex;flex-wrap:wrap;gap:8px;margin-top:11px}
 .source-line{color:var(--muted);font-size:13px;margin-top:12px}
 .source-line a{text-underline-offset:3px}
@@ -113,7 +113,7 @@ dialog::backdrop{background:#101f27a6}
 .dialog-head h2{font-size:24px}
 .dialog-image{width:100%;aspect-ratio:3.1;object-fit:cover;border-radius:5px}
 .dialog-facts{margin-top:11px;display:grid;gap:7px}
-.dialog-facts div{background:#eff4f4;padding:7px 9px;border-radius:4px}
+.dialog-facts div{background:var(--surface-muted);padding:7px 9px;border-radius:4px}
 .dialog-facts dt{font-weight:740;font-size:12px;color:#2e515c}
 .dialog-facts dd{font-size:14px}
 @media(max-width:920px){.wrap{width:calc(100% - 36px)}.hero{min-height:400px}.hero img{object-position:62% 40%}.progression,.course-grid{gap:8px}.year-card{min-height:170px;padding:11px}}
@@ -128,11 +128,11 @@ dialog::backdrop{background:#101f27a6}
 .lesson-top strong{font-size:16px;line-height:1.2}
 .lesson-top span{font-size:12px;color:#ffc6b2;font-weight:700}
 .lesson-shell{display:grid;grid-template-columns:238px minmax(0,1fr)}
-.lesson-outline{background:#f3f4ef;border-right:1px solid #dce0db;padding:16px 12px}
+.lesson-outline{background:var(--surface-muted);border-right:1px solid #dce0db;padding:16px 12px}
 .lesson-outline h3{margin:3px 5px 11px;font-size:14px;color:#34484c}
 .lesson-steps{display:grid;gap:5px}
 .lesson-steps button{display:flex;align-items:center;gap:8px;min-height:42px;width:100%;padding:7px 8px;color:#263e44;border:1px solid transparent;border-radius:5px;text-align:left;background:transparent;font-size:13px;font-weight:650}
-.lesson-steps button:hover{background:#e8eeea}
+.lesson-steps button:hover{background:#e7eaed}
 .lesson-steps button[aria-current=step]{border-color:#c6d6d3;background:white;box-shadow:inset 3px 0 var(--rust);color:#172c31}
 .lesson-steps span{display:grid;place-items:center;flex:0 0 24px;height:24px;border:1px solid #d2dcda;border-radius:50%;color:#3b555c;font-size:11px}
 .lesson-steps button[aria-current=step] span{background:#192e34;border-color:#192e34;color:white}
@@ -147,7 +147,7 @@ dialog::backdrop{background:#101f27a6}
 .lesson-photo{margin:0;border:1px solid #cbd5d4;border-radius:6px;overflow:hidden;background:#1e3137}
 .lesson-photo img{width:100%;height:clamp(205px,25vw,335px);object-fit:cover;display:block}
 .lesson-photo figcaption{color:#f0f4f1;font-size:12px;padding:6px 10px}
-.lesson-example-record{background:#f0f5f2;border:1px solid #d3e1db;border-radius:6px;padding:12px 13px;color:#234149}
+.lesson-example-record{background:var(--surface-muted);border:1px solid #d3e1db;border-radius:6px;padding:12px 13px;color:#234149}
 .lesson-example-record strong{display:block;font-size:15px;margin-bottom:6px}
 .lesson-example-record dl{margin-top:6px}
 .lesson-example-record dl div{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:6px 10px;padding:6px 0;border-top:1px solid #d6e2dd;font-size:13px}
@@ -158,13 +158,13 @@ dialog::backdrop{background:#101f27a6}
 .lesson-question{margin:0;padding:10px 12px 12px;border:1px solid #d3e1db;border-radius:6px}
 .lesson-question legend{font-size:13px;font-weight:800;color:#28454b;padding-inline:4px}
 .lesson-option{display:flex;gap:7px;align-items:start;margin-top:6px;padding:7px 8px;border:1px solid #d2dcda;border-radius:4px;font-size:14px}
-.lesson-option:hover{background:#eff5f1}
+.lesson-option:hover{background:var(--surface-muted)}
 .lesson-option input{margin-top:4px;accent-color:#16566a}
 .lesson-question .btn{margin-top:9px;min-height:35px;padding:5px 8px;font-size:13px}
-.lesson-response{font-size:13px;color:#174e45;background:#e5f3eb;border-radius:4px;margin-top:8px;padding:7px 8px}
-.lesson-response.retry{color:#653716;background:#fff0da}
+.lesson-response{font-size:13px;color:#174e45;background:var(--surface-muted);border-radius:4px;margin-top:8px;padding:7px 8px}
+.lesson-response.retry{color:#653716;background:var(--surface-muted)}
 .lesson-response:empty{display:none}
-.lesson-footer{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid #d8e1dd;padding:9px 13px;background:#f8faf8}
+.lesson-footer{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid #d8e1dd;padding:9px 13px;background:#f8f9fa}
 .lesson-footer p{font-size:13px;color:#415a5d;font-weight:650}
 .lesson-footer .btn{min-height:37px;padding:6px 10px}
 .lesson-footer .btn:disabled{opacity:.53;cursor:default}
@@ -182,14 +182,14 @@ dialog::backdrop{background:#101f27a6}
 .meeting-bar a:hover{text-decoration:underline;text-underline-offset:3px}
 .workshop{border-block:1px solid var(--line);background:#fff}
 .workshop-grid{display:grid;gap:15px;align-items:start}
-.workshop-card{border:1px solid #d2dcd9;border-radius:8px;padding:13px;background:#fbfcfa;min-width:0}
+.workshop-card{border:1px solid #d2dcd9;border-radius:8px;padding:13px;background:#fff;min-width:0}
 .workshop-card h3{font-size:19px;letter-spacing:-.02em}
 .workshop-card>p{font-size:14px;color:var(--muted);margin-top:6px}
 .sheet-switch{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:8px}
 .sheet-switch strong{font-size:13px;margin-right:auto;color:#23454d}
 .sheet-switch .btn{min-height:33px;padding:4px 8px;font-size:12px}
 .sheet-switch .btn[aria-pressed=true]{background:#143c51;color:#fff;border-color:#143c51}
-.drawing-note{margin-top:7px;padding:7px 8px;border-radius:4px;background:#e8f4ed;color:#1a4b43;font-size:13px}
+.drawing-note{margin-top:7px;padding:7px 8px;border-radius:4px;background:var(--surface-muted);color:#1a4b43;font-size:13px}
 .training-clips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}
 .clip{position:relative;background:#fff;border:1px solid var(--line);border-radius:7px;overflow:hidden}
 .clip video{display:block;background:#16282d;width:100%;aspect-ratio:16/9;object-fit:contain}
@@ -198,11 +198,11 @@ dialog::backdrop{background:#101f27a6}
 .clip-info p{font-size:13px;color:var(--muted);margin:4px 0 7px}
 .clip-info button{min-height:35px;padding:4px 8px;font-size:13px}
 .clip-meta{color:#655444;font-size:11px;font-weight:700;margin-bottom:4px}
-.meeting-details{margin:13px 0 0;border:1px solid #d0dad7;border-radius:6px;padding:9px 12px;background:#fbfcfa}
+.meeting-details{margin:13px 0 0;border:1px solid #d0dad7;border-radius:6px;padding:9px 12px;background:#fff}
 .meeting-details summary{color:#23515a;font-weight:750;font-size:14px}
 .meeting-details[open] summary{margin-bottom:8px}
 .meeting-details p{color:var(--muted);font-size:13px;margin-top:6px}
-.review-board{margin-top:12px;border:1px solid #c4d9dc;border-radius:6px;background:#eaf4f3;padding:10px 12px}
+.review-board{margin-top:12px;border:1px solid #c4d9dc;border-radius:6px;background:var(--surface-muted);padding:10px 12px}
 .review-board h3{font-size:16px}
 .review-board>p{font-size:13px;color:#3d5760;margin-top:3px}
 .review-board ul{margin:7px 0 0;padding-left:18px;font-size:13px;color:#244755}
@@ -228,24 +228,24 @@ dialog::backdrop{background:#101f27a6}
 .sheet-controls{display:flex;gap:5px;flex-wrap:wrap;padding-block:0 8px;border-bottom:1px solid #d6e1de}
 .sheet-controls .btn{font-size:12px;min-height:34px;padding:4px 7px}
 .sheet-controls .btn[aria-pressed=true]{color:#fff;background:#173c50;border-color:#173c50}
-.sheet-frame{margin:8px 0 0;border:1px solid #b9ced1;border-radius:5px;overflow:hidden;background:#f2f6f5}
+.sheet-frame{margin:8px 0 0;border:1px solid #b9ced1;border-radius:5px;overflow:hidden;background:var(--surface-muted)}
 .sheet-scroll{overflow:auto;overscroll-behavior-inline:contain}
 .sheet-frame img{width:100%;height:auto;display:block}
 .sheet-scroll.enlarged img{min-width:1150px}
 .sheet-frame figcaption{padding:6px 9px;border-top:1px solid #ccdada;color:#375963;font-size:12px;font-weight:650}
 .explore-controls{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin-top:9px}
 .explore-controls .btn{min-height:33px;padding:4px 8px;font-size:12px}
-.exercise-note{margin:10px 0 0;padding:7px 9px;border-left:3px solid #2e7384;background:#eff6f5}
+.exercise-note{margin:10px 0 0;padding:7px 9px;border-left:3px solid #2e7384;background:var(--surface-muted)}
 .exercise-note h4{font-size:14px;color:#1c4b55;margin:0}
 .exercise-note p{margin:4px 0 0;font-size:13px;color:#3c6068}
 .record-progress{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:5px 12px;margin:0 0 12px;padding:7px 10px;border:1px solid #d3dfe3;border-radius:5px;background:#fff;color:#264959}
 .record-progress label{font-size:13px;font-weight:750}
 .record-progress span{font-size:12px;color:#4f667a;font-weight:650}
-.record-progress progress{appearance:none;grid-column:1/-1;height:6px;width:100%;border:none;border-radius:8px;background:#dce8eb}
-.record-progress progress::-webkit-progress-bar{background:#dce8eb;border-radius:8px}
+.record-progress progress{appearance:none;grid-column:1/-1;height:6px;width:100%;border:none;border-radius:8px;background:#dce0e4}
+.record-progress progress::-webkit-progress-bar{background:#dce0e4;border-radius:8px}
 .record-progress progress::-webkit-progress-value{background:#2c7783;border-radius:8px}
 .record-progress progress::-moz-progress-bar{background:#2c7783;border-radius:8px}
-.attached-drawing{margin-bottom:10px;background:#edf5f3;border:1px solid #c4d9d3;border-radius:5px;padding:8px 10px;color:#244c51}
+.attached-drawing{margin-bottom:10px;background:var(--surface-muted);border:1px solid #c4d9d3;border-radius:5px;padding:8px 10px;color:#244c51}
 .attached-drawing h3{font-size:15px}
 .attached-drawing p{font-size:13px;margin-top:4px}
 .plan-review{margin-top:18px;padding:13px 14px 14px;border:1px solid #6f8a88;border-radius:6px;background:#20363a}
@@ -261,57 +261,21 @@ dialog::backdrop{background:#101f27a6}
 
 /* Committee cohort and apprentice drill-down share the same presentation records. */
 #apprentice-record{scroll-margin-top:77px}
-.cohort-dashboard{margin-bottom:25px}
-.cohort-toolbar{display:flex;align-items:end;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}
-.cohort-filters{display:flex;gap:7px 10px;flex-wrap:wrap;align-items:end}
-.cohort-filters .field{min-width:115px}
-.cohort-filters input{min-width:0;max-width:100%;width:100%;min-height:40px;padding:7px 8px;border:1px solid #bfceda;border-radius:5px;color:#172b40;background:#fff;font:14px "Segoe UI",Arial,sans-serif}
-.cohort-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:12px}
-.cohort-summary article{border:1px solid #d4e1e2;border-radius:6px;padding:9px 11px;background:#fff}
-.cohort-summary h3{font-size:13px;color:#38545e}
-.cohort-summary strong{display:block;color:#123549;font-size:25px;font-weight:800;font-variant-numeric:tabular-nums}
-.cohort-summary small{display:block;color:#53696d;font-size:12px}
-.cohort-summary .behind strong{color:#933c2b}
-.cohort-summary .soon strong{color:#80501a}
-.cohort-content{padding:12px 13px}
-.cohort-caption{margin:0 0 6px;color:#405b63;font-size:13px}
-.cohort-table-wrap{overflow:auto}
-.cohort-table{border-collapse:collapse;width:100%;min-width:640px;text-align:left;font-size:13px}
-.cohort-table th,.cohort-table td{padding:8px 9px;border-bottom:1px solid #dfebed;vertical-align:top}
-.cohort-table thead th{background:#e9f0f2;color:#284858;font-size:12px}
-.cohort-table tbody tr:last-child th,.cohort-table tbody tr:last-child td{border-bottom:0}
-.cohort-table tbody tr:hover{background:#f1f7f8}
-.cohort-table tbody th{width:20%;font-weight:650}
-.cohort-table small{display:block;color:#4f667a;font-size:12px;margin-top:2px}
-.cohort-name{font-size:14px}
-.cohort-item-name{font-weight:700}
-.cohort-state{display:inline-block;border-radius:20px;padding:3px 8px;color:#164d40;background:#dceee5;white-space:nowrap;font-size:11px;font-weight:760}
-.cohort-state.behind{color:#783426;background:#fae6dd}
-.cohort-state.soon{color:#70480e;background:#f9eedb}
 .apprentice-record-heading{display:flex;justify-content:space-between;align-items:end;gap:10px;margin:0 0 9px;flex-wrap:wrap}
 .apprentice-record-heading h3{font-size:26px;letter-spacing:-.025em}
 .record-pickers{display:flex;align-items:end;gap:8px 12px;flex-wrap:wrap}
-.record-classes{margin:0 0 12px;border:1px solid #cbdde0;border-radius:5px;background:#f7faf8;padding:8px 10px}
+.record-classes{margin:0 0 12px;border:1px solid #cbdde0;border-radius:5px;background:#f8f9fa;padding:8px 10px}
 .record-classes summary{font-size:13px;color:#234e5c;font-weight:750}
 .record-classes ul{display:grid;gap:7px;padding:6px 0 0;margin:0;list-style:none}
 .record-classes li{display:flex;justify-content:space-between;align-items:start;gap:5px 11px;flex-wrap:wrap;border-top:1px solid #dde9e8;padding-top:7px}
 .record-classes li p{font-size:12px;color:#4b6269;margin-top:3px}
 .record-classes .text-button{font-size:13px}
-@media(max-width:750px){.cohort-summary{grid-template-columns:repeat(2,minmax(0,1fr))}.cohort-content{padding:8px}.cohort-filters{width:100%}.cohort-filters .field:first-child{flex:1 1 100%}.cohort-filters .field:not(:first-child){flex:1 1 120px}.record-pickers{width:100%}.record-pickers .field{max-width:100%}}
-
 /* Class-to-apprentice review. */
-.cohort-view-switch{display:flex;gap:5px;margin:0 0 8px}
-.cohort-view-switch .btn{min-height:36px}
-.cohort-view-switch .btn[aria-pressed=true]{color:#fff;background:#143c50;border-color:#143c50}
-.class-cohort-table{min-width:815px}
-.class-cohort-table tbody th{width:22%}
-.class-cohort-table .cohort-state{margin-bottom:3px}
-.class-follow-up{font-weight:700;color:#314e5b}
-.class-breakdown{margin:11px 0 1px;border:1px solid #d0dfe2;border-radius:5px;background:#f7faf8;padding:9px 10px;scroll-margin-top:77px}
+.class-breakdown{margin:11px 0 1px;border:1px solid #d0dfe2;border-radius:5px;background:#f8f9fa;padding:9px 10px;scroll-margin-top:77px}
 .class-breakdown header{display:flex;align-items:start;justify-content:space-between;gap:7px;flex-wrap:wrap;margin-bottom:5px}
 .class-breakdown h3{font-size:17px}
 .class-breakdown .btn{min-height:32px;padding:4px 7px;font-size:12px}
-.class-data-note{padding:6px 8px;margin:4px 0 7px;border-left:3px solid #d48b51;background:#fff5e9;color:#623818;font-size:13px}
+.class-data-note{padding:6px 8px;margin:4px 0 7px;border-left:3px solid var(--followup);background:var(--surface-muted);color:var(--ink);font-size:13px}
 .class-learner-list{padding:0;margin:0;list-style:none;display:grid;gap:5px}
 .class-learner-list li{display:flex;justify-content:space-between;align-items:start;gap:8px 13px;flex-wrap:wrap;border-top:1px solid #dce8e7;padding:4px 0}
 .class-learner-list li p{font-size:12px;color:#4b6269;margin-top:3px}
@@ -322,29 +286,26 @@ dialog::backdrop{background:#101f27a6}
 .question-review .fine{margin:3px 0 6px}
 .question-review-layout{display:grid;grid-template-columns:minmax(200px,.9fr) minmax(0,1.1fr);gap:8px}
 .question-options{display:grid;gap:4px;align-content:start;margin:0;padding:0;list-style:none}
-.question-options button{display:flex;justify-content:space-between;gap:8px;width:100%;padding:6px 7px;border:1px solid #d3e0e3;border-radius:4px;background:#f5f8f7;color:#204451;text-align:left;font-size:12px;font-weight:650;line-height:1.35}
-.question-options button:hover{background:#edf4f3}
-.question-options button[aria-pressed=true]{background:#e5f0ee;border-color:#588377;box-shadow:inset 3px 0 #205e66}
+.question-options button{display:flex;justify-content:space-between;gap:8px;width:100%;padding:6px 7px;border:1px solid #d3e0e3;border-radius:4px;background:#fff;color:#204451;text-align:left;font-size:12px;font-weight:650;line-height:1.35}
+.question-options button:hover{background:var(--surface-muted)}
+.question-options button[aria-pressed=true]{background:var(--surface-muted);border-color:var(--navy);box-shadow:inset 3px 0 var(--navy)}
 .question-options small{font-size:11px;white-space:nowrap;color:#455e67}
-.question-response{background:#f0f6f5;border:1px solid #d3e0e3;border-radius:5px;padding:7px 8px}
+.question-response{background:var(--surface-muted);border:1px solid #d3e0e3;border-radius:5px;padding:7px 8px}
 .question-response h5{font-size:13px;margin:0 0 4px}
 .question-response p,.question-response ul{font-size:12px;color:#3d5965;margin:3px 0}
 .question-response ul{padding-left:17px}
 .question-response section+section{margin-top:7px;padding-top:7px;border-top:1px solid #d5e2e1}
 .question-response strong{color:#214652}
 @media(max-width:740px){.question-review-layout{grid-template-columns:minmax(0,1fr)}}
-.question-flag{border:1px solid #cd9e8c;cursor:pointer}
-.question-flag:hover{text-decoration:underline}
-
 /* Supplemental classroom resources for the JATC walkthrough. */
-#training-library{background:#ecf3f1;color:#153139;scroll-margin-top:75px}
+#training-library{background:var(--surface-muted);color:#153139;scroll-margin-top:75px}
 #training-library h2{font-size:clamp(2rem,5vw,3.8rem);line-height:1.05;letter-spacing:-.045em;margin:.24em 0}
 #training-library h3{letter-spacing:-.02em}
 .library-lead{max-width:70ch}
 .library-flow,.library-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0}
-.library-flow>div{background:#163740;color:#f5f8f7;padding:16px 18px;border-top:4px solid #e9b66a;min-width:0}
+.library-flow>div{background:#163740;color:#f5f8f7;padding:16px 18px;border-top:3px solid #8190a0;min-width:0}
 .library-flow span,.library-tag{color:#3d5b62;font-size:.74rem;font-weight:750;letter-spacing:.07em}
-.library-flow span{display:block;color:#ffce8b}.library-flow b,.library-flow small{display:block;margin-top:6px}
+.library-flow span{display:block;color:#f2f4f6}.library-flow b,.library-flow small{display:block;margin-top:6px}
 .library-controls{display:flex;gap:14px;align-items:end;flex-wrap:wrap}
 .library-field{display:grid;gap:4px;font-weight:680}
 .library-controls input,.library-controls select{font:inherit;width:100%;color:#153139;background:#fff;padding:.53rem .7rem;min-height:44px;border:1px solid #6a8687;border-radius:5px}
@@ -354,7 +315,7 @@ dialog::backdrop{background:#101f27a6}
 .library-cards article h3{margin:.2rem 0}.library-cards details{margin-top:.8rem;font-size:.88rem}.library-cards details p{margin:.45rem 0}
 .library-cards .btn{margin-top:auto}.library-cards summary{cursor:pointer;font-weight:700}
 .library-photo{display:block;width:100%;height:142px;object-fit:cover;border-radius:4px}
-.library-pilot{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;border:1px solid #a6bdb9;background:#f7faf9;padding:17px;margin-top:18px}
+.library-pilot{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;border:1px solid #a6bdb9;background:#f8f9fa;padding:17px;margin-top:18px}
 .library-pilot h3{margin:.4rem 0}.library-pilot p,.library-note{margin:.45rem 0}.library-note{border-left:3px solid #7f694d;padding:8px 12px;font-size:.85rem}
 @media(max-width:740px){.library-flow,.library-cards,.library-pilot{grid-template-columns:1fr}.library-field{width:100%}}
 #training-clips{scroll-margin-top:98px}
@@ -367,7 +328,7 @@ dialog::backdrop{background:#101f27a6}
 .hero-shortcuts{display:flex;flex-wrap:wrap;gap:8px 19px;margin-top:13px;font-size:14px}
 .hero-shortcuts a{color:#f7f3ed;text-decoration-color:#f7f3eda0;text-underline-offset:4px;font-weight:680}
 .hero-shortcuts a:hover{text-decoration-color:#fff}
-.board-walkthrough{background:#eaf0ed;scroll-margin-top:82px}
+.board-walkthrough{background:var(--surface-muted);scroll-margin-top:82px}
 .board-walkthrough .intro p:not(.eyebrow){max-width:76ch}
 .board-flow{display:grid;grid-template-columns:1fr 1fr 1.05fr;gap:13px;align-items:stretch}
 .board-card{min-width:0;display:flex;flex-direction:column;background:#fff;border:1px solid #b6c7c4;border-radius:6px;overflow:hidden}
@@ -377,7 +338,7 @@ dialog::backdrop{background:#101f27a6}
 .board-card p:not(.eyebrow){font-size:14px;line-height:1.48;margin:0 0 13px}
 .board-card .btn{margin-top:auto}
 .board-record{background:#183844;border-color:#183844;color:#eff7f4}
-.board-record .eyebrow{color:#ffd29a}
+.board-record .eyebrow{color:#f2f4f6}
 .board-record .board-card-body>p:not(.eyebrow){color:#d7e8e7}
 .board-evidence{display:grid;gap:0;align-self:stretch;margin:0 0 14px}
 .board-evidence>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;align-items:baseline;padding:8px 0;border-top:1px solid #4d6974}
@@ -389,6 +350,81 @@ dialog::backdrop{background:#101f27a6}
 #example-verification{scroll-margin-top:90px}
 @media(max-width:920px){.board-evidence>div{grid-template-columns:1fr;gap:2px}.board-evidence dd{text-align:left}}
 @media(max-width:760px){.board-walkthrough,#example-verification{scroll-margin-top:124px}.board-flow,.board-ownership{grid-template-columns:1fr}.board-evidence>div{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.board-evidence dd{text-align:right}}
+
+/* Cohort review cards */
+.cohort-dashboard{margin-bottom:34px}
+.cohort-intro{align-items:center}
+
+.cohort-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin-bottom:16px}
+.cohort-metric{--metric-accent:var(--navy);min-width:0;display:grid;align-content:start;justify-items:start;gap:6px;padding:13px 15px 14px;color:var(--ink);background:#fff;border:1px solid #c4cbd2;border-radius:4px;text-align:left;cursor:pointer}
+.metric-behind{--metric-accent:var(--attention)}
+.metric-mentor{--metric-accent:#284b6a}
+.metric-lesson{--metric-accent:var(--followup)}
+.cohort-metric:hover{border-color:var(--navy)}
+.cohort-metric[aria-pressed=true]{color:#fff;background:var(--navy);border-color:var(--navy)}
+.cohort-metric strong{color:var(--metric-accent);font-size:clamp(29px,3.4vw,42px);line-height:1;font-variant-numeric:tabular-nums}
+.cohort-metric[aria-pressed=true] strong{color:inherit}
+.cohort-metric span{font-size:14px;font-weight:800;line-height:1.25}
+.cohort-toolbar{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.cohort-view-switch{display:flex;gap:4px;padding:3px;border:1px solid #c4cbd2;border-radius:4px;background:#fff}
+.cohort-view-switch .btn{min-height:44px;border-color:transparent;background:transparent}
+.cohort-view-switch .btn[aria-pressed=true]{color:#fff;background:#143c50;border-color:#143c50}
+.cohort-view-switch .btn:not([aria-pressed=true]):hover{background:var(--surface-muted)}
+.cohort-filters{display:flex;gap:7px 10px;flex-wrap:wrap;align-items:end;max-width:100%}
+.cohort-filters .field{min-width:120px}
+.cohort-filters input{min-width:0;max-width:100%;width:100%;min-height:42px;padding:7px 8px;border:1px solid #bfceda;border-radius:5px;color:#172b40;background:#fff;font:14px "Segoe UI",Arial,sans-serif}
+.cohort-filters select{min-height:42px}
+.cohort-section-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:0 0 8px}
+.cohort-caption{color:#405b63;font-size:14px}
+.cohort-empty{padding:14px;border:1px dashed #aebdbd;border-radius:6px;background:#f8f9fa}
+.cohort-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin:0;padding:0;list-style:none}
+.class-cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cohort-card{display:flex;min-width:0;flex-direction:column;gap:9px;padding:12px 14px;background:#fff;border:1px solid #c4cbd2;border-radius:4px}
+.cohort-card.lesson-review{border-left:3px solid var(--followup)}
+.cohort-card-head{display:flex;justify-content:space-between;align-items:start;gap:4px 8px;flex-wrap:wrap}
+.cohort-card .cohort-name{display:block;border:0;min-height:44px;margin:-5px 0 0;font-size:17px;line-height:1.24;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:#82a7af;text-underline-offset:3px}
+.cohort-card .cohort-name:hover{text-decoration-color:currentColor}
+.cohort-card small{display:block;color:#435f68;font-size:12px;font-weight:600}
+.cohort-state{display:inline-flex;align-items:center;gap:5px;padding:3px 0;color:var(--complete);white-space:nowrap;font-size:12px;font-weight:740}
+.cohort-state::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.cohort-state.behind{color:var(--attention)}
+.cohort-state.soon,.cohort-state.lesson-review{color:var(--followup)}
+.cohort-state.mentor-review{color:#284b6a}
+.cohort-state.scheduled{color:var(--slate)}
+.cohort-progress{width:100%}
+.cohort-progress-label{display:flex;align-items:baseline;justify-content:space-between;gap:6px;color:#36535c;font-size:12px}
+.cohort-progress-label strong{color:#153d48;font-size:14px;font-variant-numeric:tabular-nums}
+.cohort-progress progress,.question-options progress{appearance:none;display:block;width:100%;height:7px;margin:3px 0 0;border:0;border-radius:9px;background:#dce0e4;color:var(--accent,var(--navy))}
+.cohort-progress progress::-webkit-progress-bar,.question-options progress::-webkit-progress-bar{border-radius:9px;background:#dce0e4}
+.cohort-progress progress::-webkit-progress-value,.question-options progress::-webkit-progress-value{border-radius:9px;background:var(--accent,var(--navy))}
+.cohort-progress progress::-moz-progress-bar,.question-options progress::-moz-progress-bar{border-radius:9px;background:var(--accent,var(--navy))}
+.cohort-action{margin-top:auto;padding-top:7px;border-top:1px solid #e1eaea;font-size:13px;color:#153d48}
+.cohort-action strong{display:block;font-size:14px;line-height:1.25}
+.cohort-action small{margin-top:3px}
+.cohort-action .btn{min-height:42px}
+.class-evidence{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:3px;align-items:stretch}
+.class-evidence>div{min-width:0;background:#fff;padding:6px 3px;color:var(--navy);text-align:center}
+.class-evidence>div+div{border-left:1px solid var(--line)}
+.class-evidence dt{font-size:11px;font-weight:650;line-height:1.2}
+.class-evidence dd{font-size:15px;font-weight:790;font-variant-numeric:tabular-nums}
+.cohort-definitions{margin-top:12px;color:#405b63;font-size:13px}
+.cohort-definitions summary{cursor:pointer;font-weight:700}
+.cohort-definitions p{max-width:78ch;margin:3px 0}
+.cohort-card button:focus-visible,.cohort-metric:focus-visible,.cohort-view-switch button:focus-visible{outline:3px solid #07516f;outline-offset:3px}
+.question-options button{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;min-height:44px;font-size:13px}
+.question-options progress{grid-column:1/-1;--accent:var(--attention);margin:0}
+#question-show-more{margin-top:6px}
+.question-response h5{font-size:14px}
+.question-response p,.question-response ul{font-size:13px}
+@media(max-width:1050px){.cohort-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){.class-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:750px){.cohort-summary{grid-template-columns:repeat(2,minmax(0,1fr))}.cohort-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.cohort-filters{width:100%}.cohort-filters .field{flex:1 1 122px}.cohort-filters .field:has(input){flex-basis:100%}.cohort-filters select{width:100%}.record-pickers{width:100%}.record-pickers .field{max-width:100%}}
+@media(max-width:520px){.cohort-cards{grid-template-columns:minmax(0,1fr)}.cohort-intro{align-items:start}.cohort-metric{padding:10px 11px}.cohort-metric span{font-size:13px}.class-breakdown{scroll-margin-top:120px}}
+.class-breakdown{margin:0 0 12px;padding:14px;border-color:#b6c8ca;border-radius:7px;background:#fff}
+.class-breakdown h3{font-size:22px}.class-breakdown .btn{min-height:42px}
+.class-evidence-detail{max-width:470px;margin-top:7px}
+@media(max-width:520px){#portal,#lesson,#drawing-lab,#apprentice-record,#class-breakdown-title,#apprentice-record-title{scroll-margin-top:132px}}
+@media(max-width:350px){#portal,#lesson,#drawing-lab,#apprentice-record,#class-breakdown-title,#apprentice-record-title{scroll-margin-top:178px}}
 </style>
 </head>
 <body>
@@ -672,60 +708,48 @@ dialog::backdrop{background:#101f27a6}
   </section>
   <section id="portal" class="section trace" aria-labelledby="portal-title">
     <div class="wrap">
-      <header class="intro"><div><p class="eyebrow">For the apprenticeship committee</p><h2 id="portal-title" tabindex="-1">JATC Cohort Dashboard</h2><p>See who needs support, where the class is getting stuck, and which instructor or mentor can follow up.</p></div></header>
+      <header class="intro cohort-intro"><h2 id="portal-title" tabindex="-1">JATC Cohort Dashboard</h2><span class="portal-label">Fictional snapshot · Dec 4</span></header>
       <section class="cohort-dashboard" aria-label="Fictional cohort progress">
-        <div class="cohort-view-switch" role="group" aria-label="Dashboard view">
-          <button type="button" class="btn" data-cohort-view="apprentices" aria-pressed="true" aria-controls="apprentices-panel">Apprentices</button>
-          <button type="button" class="btn" data-cohort-view="classes" aria-pressed="false" aria-controls="classes-panel">Classes</button>
+        <div class="cohort-summary" role="group" aria-label="Quick filters for the selected year">
+          <button type="button" class="cohort-metric" data-cohort-metric="all" aria-pressed="true"><strong id="cohort-total"></strong><span>All apprentices</span></button>
+          <button type="button" class="cohort-metric metric-behind" data-cohort-metric="behind" aria-pressed="false"><strong id="cohort-behind"></strong><span>Behind</span></button>
+          <button type="button" class="cohort-metric metric-mentor" data-cohort-metric="mentor" aria-pressed="false"><strong id="cohort-mentor"></strong><span>Mentor reviews</span></button>
+          <button type="button" class="cohort-metric metric-lesson" data-cohort-metric="lesson" aria-pressed="false"><strong id="cohort-flagged"></strong><span>Lessons to review</span></button>
         </div>
         <div class="cohort-toolbar">
+          <div class="cohort-view-switch" role="group" aria-label="Dashboard view">
+            <button type="button" class="btn" data-cohort-view="apprentices" aria-pressed="true" aria-controls="apprentices-panel">Apprentices</button>
+            <button type="button" class="btn" data-cohort-view="classes" aria-pressed="false" aria-controls="classes-panel">Classes</button>
+          </div>
           <div class="cohort-filters">
-            <label class="field" id="person-search-field">Find an apprentice<input id="cohort-search" type="search" placeholder="Search by name"></label>
-            <label class="field">Year<select id="cohort-year"><option value="all">All years</option></select></label>
-            <label class="field" id="person-status-field">Progress status<select id="cohort-status"><option value="all">All statuses</option><option value="behind">Behind</option><option value="soon">Due soon</option><option value="ontrack">On track</option></select></label>
-            <label class="field" id="class-search-field" hidden>Find a class<input id="class-search" type="search" placeholder="Search by class name"></label>
-            <label class="field" id="class-status-field" hidden>Class follow-up<select id="class-status"><option value="all">All classes</option><option value="lesson">Lessons to review</option><option value="overdue">Past-due records</option></select></label>
+            <div class="field" id="person-search-field"><label for="cohort-search">Apprentice</label><input id="cohort-search" type="search" placeholder="Search names"></div>
+            <div class="field" id="class-search-field" hidden><label for="class-search">Class</label><input id="class-search" type="search" placeholder="Search classes"></div>
+            <div class="field"><label for="cohort-year">Year</label><select id="cohort-year"><option value="all">All years</option></select></div>
+            <div class="field" id="person-status-field"><label for="cohort-status">Status</label><select id="cohort-status"><option value="all">All statuses</option><option value="behind">Behind</option><option value="soon">Due soon</option><option value="ontrack">On track</option><option value="mentor">Mentor review</option></select></div>
+            <div class="field" id="class-status-field" hidden><label for="class-status">Follow-up</label><select id="class-status"><option value="all">All classes</option><option value="lesson">Lessons to review</option><option value="overdue">Past-due records</option></select></div>
           </div>
-          <span class="portal-label">Fictional snapshot · December 4, 2026</span>
         </div>
-        <div class="cohort-summary" aria-label="Counts for the selected year">
-          <article><h3>Apprentices</h3><strong id="cohort-total"></strong><small id="cohort-scope">All years</small></article>
-          <article class="behind"><h3>Behind</h3><strong id="cohort-behind"></strong><small>At least one past-due class</small></article>
-          <article class="soon"><h3>Due soon</h3><strong id="cohort-soon"></strong><small>Due within seven days, no overdue class</small></article>
-          <article><h3>Mentor reviews pending</h3><strong id="cohort-mentor"></strong><small>Submitted jobsite logs</small></article>
-        </div>
-        <article id="apprentices-panel" class="portal-frame">
-          <header class="portal-head"><strong>Ironworker cohort · member progress</strong><span class="portal-label">Example records</span></header>
-          <div class="cohort-content">
-            <p id="cohort-result" class="cohort-caption" role="status"></p>
-            <div class="cohort-table-wrap" role="region" aria-label="Cohort member progress table" tabindex="0">
-              <table class="cohort-table">
-                <thead><tr><th scope="col">Apprentice</th><th scope="col">Status</th><th scope="col">Classes complete</th><th scope="col">First item to follow up</th><th scope="col">Class due</th></tr></thead>
-                <tbody id="cohort-rows"></tbody>
-              </table>
-            </div>
-            <p class="fine">In this example, a class is complete once its four required records are in. Status follows the illustrative class due date.</p>
-          </div>
-        </article>
-        <article id="classes-panel" class="portal-frame" hidden>
-          <header class="portal-head"><strong>Class-by-class progress</strong><span class="portal-label">Same cohort records</span></header>
-          <div class="cohort-content">
+        <section id="apprentices-panel" aria-label="Apprentice progress">
+          <p id="cohort-result" class="cohort-caption cohort-section-head" role="status"></p>
+          <ul id="cohort-rows" class="cohort-cards" role="list"></ul>
+        </section>
+        <section id="classes-panel" aria-label="Class progress" hidden>
+          <div class="cohort-section-head">
             <p id="class-result" class="cohort-caption" role="status"></p>
-            <div class="cohort-table-wrap" role="region" aria-label="Class-by-class progress table" tabindex="0">
-              <table class="cohort-table class-cohort-table">
-                <thead><tr><th scope="col">Class</th><th scope="col">All records complete</th><th scope="col">Knowledge</th><th scope="col">Practical sign-off</th><th scope="col">Instruction and jobsite hours</th><th scope="col">What to review</th></tr></thead>
-                <tbody id="class-cohort-rows"></tbody>
-              </table>
-            </div>
-            <p class="fine">The display flags a lesson when two or more apprentices missed their first check. Apprentices who are yet to attempt the check stay separate. Use the class breakdown to decide what needs reteaching or follow-up.</p>
+            <button type="button" id="class-show-more" class="btn" aria-expanded="false" aria-controls="class-cohort-rows" hidden></button>
+          </div>
             <section id="class-breakdown" class="class-breakdown" aria-labelledby="class-breakdown-title" hidden>
               <header><div><h3 id="class-breakdown-title" tabindex="-1"></h3><p class="fine" id="class-breakdown-context"></p></div><button type="button" id="class-breakdown-close" class="btn">Close class breakdown</button></header>
+              <div id="class-evidence-detail" class="class-evidence-detail"></div>
               <p class="class-data-note" id="class-review-note"></p>
               <section class="question-review" aria-labelledby="question-review-title">
                 <h4 id="question-review-title">Questions missed on the first check</h4>
                 <p class="fine" id="question-review-count" role="status"></p>
                 <div class="question-review-layout" id="question-review-layout" hidden>
-                  <ul id="question-options" class="question-options" aria-label="Questions and miss counts"></ul>
+                  <div>
+                    <ul id="question-options" class="question-options" aria-label="Questions and miss counts"></ul>
+                    <button type="button" id="question-show-more" class="btn" aria-expanded="false" aria-controls="question-options" hidden></button>
+                  </div>
                   <div class="question-response" aria-live="polite">
                     <section aria-labelledby="question-answer-title">
                       <h5 id="question-answer-title">What the apprentices selected</h5>
@@ -744,8 +768,13 @@ dialog::backdrop{background:#101f27a6}
 
               <ul id="class-learner-list" class="class-learner-list"></ul>
             </section>
-          </div>
-        </article>
+          <ul id="class-cohort-rows" class="cohort-cards class-cards" role="list"></ul>
+        </section>
+        <details class="cohort-definitions">
+          <summary>How progress is counted</summary>
+          <p>A class is complete when its quiz, observed skill, related instruction and jobsite hours are recorded. Status follows the demo due date. Due soon means within seven days.</p>
+          <p>Mentor reviews count submitted jobsite entries. Class card counts show apprentices with each record. A lesson is flagged after two or more first-check misses. Retakes preserve that first-check history.</p>
+        </details>
       </section>
       <div id="apprentice-record" class="apprentice-record-heading">
         <div><h3 id="apprentice-record-title" tabindex="-1">Apprentice record</h3><p class="fine">Assigned learning, scored checks, observed skills, and approved hours.</p></div>
@@ -1037,51 +1066,74 @@ function openPerson(person,subject,navigate=true){
   }
 }
 
+function cohortProgress(label,value,total){
+  const section=node("div",undefined,"cohort-progress");
+  const caption=node("div",undefined,"cohort-progress-label");
+  caption.append(node("span",label),node("strong",value+" / "+total));
+  const bar=node("progress");
+  bar.max=total;
+  bar.value=value;
+  bar.setAttribute("aria-label",label+" · "+value+" of "+total);
+  section.append(caption,bar);
+  return section;
+}
+
+const cohortMetrics=[...document.querySelectorAll("[data-cohort-metric]")];
 function drawCohort(){
   const year=$("cohort-year").value;
   const filter=$("cohort-status").value;
   const query=$("cohort-search").value.trim().toLocaleLowerCase("en-US");
-  const planExample=classReview({subject:drawingSubject,due:classDue.get(drawingSubject.id)},cohortPeople.filter(person=>person.year===drawingSubject.year));
+  const plans=year==="all"?classPlans.flat():classPlans[Number(year)-1];
+  const classScope=plans.map(plan=>classReview(plan,cohortPeople.filter(person=>person.year===plan.subject.year)));
+  const planExample=classScope.find(summary=>summary.subject===drawingSubject)||
+    classReview({subject:drawingSubject,due:classDue.get(drawingSubject.id)},cohortPeople.filter(person=>person.year===drawingSubject.year));
   $("plan-first-checks").textContent=planExample.firstMisses+" of "+planExample.attempted+" submitted first checks missed the passing score. "+planExample.unattempted+" of "+planExample.assigned+" apprentices have yet to attempt the check.";
   const scope=cohortPeople
     .filter(person=>year==="all"||person.year===Number(year))
     .map(personReview);
   $("cohort-total").textContent=scope.length;
-  $("cohort-scope").textContent=year==="all"?"All years":years[Number(year)-1].name;
   $("cohort-behind").textContent=scope.filter(item=>item.status==="behind").length;
-  $("cohort-soon").textContent=scope.filter(item=>item.status==="soon").length;
   $("cohort-mentor").textContent=scope.reduce((sum,item)=>sum+item.mentor,0);
+  $("cohort-flagged").textContent=classScope.filter(summary=>summary.flagged).length;
+  for(const button of cohortMetrics){
+    const target=button.dataset.cohortMetric;
+    const active=cohortView==="classes"?target==="lesson"&&$("class-status").value==="lesson":target===filter;
+    button.setAttribute("aria-pressed",String(active));
+  }
   if(cohortView==="classes"){
-    drawClassCohort(year);
+    drawClassCohort(classScope);
     return;
   }
 
   const visible=scope
-    .filter(item=>(filter==="all"||item.status===filter)&&item.person.name.toLocaleLowerCase("en-US").includes(query))
+    .filter(item=>item.person.name.toLocaleLowerCase("en-US").includes(query)&&
+      (filter==="all"||item.status===filter||(filter==="mentor"&&item.mentor>0)))
     .sort((a,b)=>cohortRank[a.status]-cohortRank[b.status]||
       (a.first?.due||"9999-12-31").localeCompare(b.first?.due||"9999-12-31")||
       a.person.name.localeCompare(b.person.name));
   $("cohort-result").textContent=visible.length
-    ? "Showing "+visible.length+" of "+scope.length+" apprentices. Select a name to open the record."
-    : "No apprentices match these filters.";
+    ?visible.length+" of "+scope.length+" apprentices"
+    :"No apprentices match these filters.";
+  $("cohort-result").classList.toggle("cohort-empty",!visible.length);
   $("cohort-rows").replaceChildren(...visible.map(({person,classes,completed,status,first})=>{
-    const tr=node("tr");
-    const header=node("th");
-    header.scope="row";
+    const item=node("li",undefined,"cohort-card "+status);
+    const pending=filter==="mentor"?classes.find(entry=>entry.record.ojl==="pending"):null;
+    const followUp=pending||first;
+    const head=node("div",undefined,"cohort-card-head");
+    const name=node("div");
     const select=node("button",person.name,"text-button cohort-name");
     select.type="button";
     select.setAttribute("aria-label","Open "+person.name+" apprentice record");
-    select.addEventListener("click",()=>openPerson(person));
-    header.append(select,node("small",years[person.year-1].name));
-    const statusCell=node("td");
-    statusCell.append(node("span",cohortStatuses[status],"cohort-state "+status));
-    const follow=node("td","All example class records complete");
-    if(first){
-      const remaining=first.gaps.length-1;
-      follow.replaceChildren(node("span",first.gaps[0].label+(remaining?" + "+remaining+" more":""),"cohort-item-name"),node("small",first.subject.title));
-    }
-    tr.append(header,statusCell,node("td",completed+" of "+classes.length),follow,node("td",first?shortDate(first.due):"—"));
-    return tr;
+    select.addEventListener("click",()=>openPerson(person,pending?.subject));
+    name.append(select,node("small",years[person.year-1].name));
+    head.append(name,node("span",cohortStatuses[status],"cohort-state "+status));
+    const action=node("div",undefined,"cohort-action");
+    if(followUp){
+      const gap=pending?"Mentor review":followUp.gaps[0].label;
+      action.append(node("strong",gap),node("small",followUp.subject.title+" · Due "+shortDate(followUp.due)));
+    }else action.append(node("strong","All class records complete"));
+    item.append(head,cohortProgress("Classes complete",completed,classes.length),action);
+    return item;
   }));
 }
 let cohortView="apprentices";
@@ -1127,39 +1179,67 @@ function classReview(plan,people){
 }
 
 function classFollowUp(summary){
-  if(summary.flagged)return ["Review lesson","behind",summary.firstMisses+" of "+summary.attempted+" first checks missed"];
-  if(summary.overdue)return ["Past-due records","behind",summary.overdue+" apprentice"+(summary.overdue===1?"":"s")+" with open records"];
-  if(summary.pending+summary.returned)return ["Jobsite follow-up","soon",summary.pending+" pending · "+summary.returned+" returned"];
-  if(summary.retries)return ["Quiz follow-up","soon",summary.retries+" current retr"+(summary.retries===1?"y":"ies")];
-  if(summary.complete===summary.assigned)return ["Records complete","ontrack","All records received"];
-  return ["Scheduled","ontrack","Class due "+shortDate(summary.due)];
+  if(summary.flagged)return ["Review lesson","lesson-review",summary.firstMisses+" of "+summary.attempted+" missed"];
+  if(summary.overdue)return ["Past due","behind",summary.overdue+" open"];
+  if(summary.pending+summary.returned)return ["Jobsite follow-up","mentor-review",
+    [summary.pending?summary.pending+" pending":null,summary.returned?summary.returned+" returned":null].filter(Boolean).join(" · ")];
+  if(summary.retries)return ["Quiz follow-up","soon",summary.retries+" "+(summary.retries===1?"retry":"retries")];
+  if(summary.complete===summary.assigned)return ["Complete","ontrack",""];
+  return ["Scheduled","scheduled",""];
 }
 
 function openClassBreakdown(id){
-  if(classFocusId!==id)questionFocusIndex=null;
+  if(classFocusId!==id){
+    questionFocusIndex=null;
+    showAllQuestions=false;
+  }
   classFocusId=id;
-  drawClassCohort($("cohort-year").value);
+  drawCohort();
   $("class-breakdown-title").focus();
 }
 
-function drawClassCohort(year){
+const featuredClassCount=6;
+let showAllClasses=false;
+
+function classEvidence(summary){
+  const data=[
+    ["Quiz",summary.knowledge,"Quiz passes"],
+    ["Skill",summary.skill,"Observed skills"],
+    ["Class credit",summary.instruction,"Accepted instruction records"],
+    ["Jobsite credit",summary.approved,"Approved jobsite records"]
+  ];
+  const list=node("dl",undefined,"class-evidence");
+  for(const [label,count,fullLabel] of data){
+    const entry=node("div");
+    const term=node("dt",label);
+    term.setAttribute("aria-label",fullLabel);
+    entry.append(term,node("dd",count+"/"+summary.assigned));
+    list.append(entry);
+  }
+  return list;
+}
+
+function drawClassCohort(scoped){
   const filter=$("class-status").value;
   const search=$("class-search").value.trim().toLocaleLowerCase("en-US");
-  const plans=year==="all"?classPlans.flat():classPlans[Number(year)-1];
-  const scoped=plans
-    .map(plan=>classReview(plan,cohortPeople.filter(person=>person.year===plan.subject.year)));
-  const visible=scoped
+  const matches=scoped
     .filter(summary=>summary.subject.title.toLocaleLowerCase("en-US").includes(search)&&
       (filter==="all"||(filter==="lesson"&&summary.flagged)||(filter==="overdue"&&summary.overdue>0)))
     .sort((a,b)=>Number(b.flagged)-Number(a.flagged)||b.overdue-a.overdue||a.due.localeCompare(b.due)||a.subject.title.localeCompare(b.subject.title));
-  const flags=scoped.filter(summary=>summary.flagged).length;
-  $("class-result").textContent=(visible.length?"Showing "+visible.length+" of "+scoped.length+" classes. ":"No classes match these filters. ")+
-    flags+" lesson"+(flags===1?"":"s")+" flagged for review in this year selection.";
+  const visible=showAllClasses?matches:matches.slice(0,featuredClassCount);
+  $("class-result").textContent=matches.length
+    ?visible.length+" of "+(visible.length===matches.length?scoped.length:matches.length)+" classes"+(visible.length<matches.length?" · Priority first":"")
+    :"No classes match these filters.";
+  $("class-result").classList.toggle("cohort-empty",!matches.length);
+  const more=$("class-show-more");
+  more.hidden=matches.length<=featuredClassCount;
+  more.textContent=showAllClasses?"Show fewer classes":"Show all "+matches.length+" classes";
+  more.setAttribute("aria-expanded",String(showAllClasses));
 
   $("class-cohort-rows").replaceChildren(...visible.map(summary=>{
-    const tr=node("tr");
-    const heading=node("th");
-    heading.scope="row";
+    const [follow,style,reason]=classFollowUp(summary);
+    const item=node("li",undefined,"cohort-card "+style);
+    const heading=node("div");
     const open=node("button",summary.subject.title,"text-button cohort-name");
     open.type="button";
     open.dataset.classRow=summary.subject.id;
@@ -1167,37 +1247,29 @@ function drawClassCohort(year){
     open.addEventListener("click",()=>openClassBreakdown(summary.subject.id));
     heading.append(open,node("small",years[summary.subject.year-1].name+" · Due "+shortDate(summary.due)));
 
-    const knowledge=node("td",summary.knowledge+" of "+summary.assigned+" passed");
-    knowledge.append(node("small",summary.retries+" "+(summary.retries===1?"retry":"retries")+" · "+summary.unattempted+" unattempted"));
-    const hours=node("td",summary.instruction+" of "+summary.assigned+" instruction accepted");
-    hours.append(node("small",summary.approved+" of "+summary.assigned+" jobsite approved"));
-    if(summary.pending||summary.returned)hours.append(node("small",summary.pending+" pending mentor · "+summary.returned+" returned"));
-
-    const [follow,style,reason]=classFollowUp(summary);
-    const review=node("td");
-    const reviewLabel=node(summary.flagged?"button":"span",follow,"cohort-state "+style);
+    const action=node("div",undefined,"cohort-action cohort-card-head");
     if(summary.flagged){
-      reviewLabel.type="button";
-      reviewLabel.classList.add("question-flag");
-      reviewLabel.setAttribute("aria-label","Review questions for "+summary.subject.title);
-      reviewLabel.addEventListener("click",()=>openClassBreakdown(summary.subject.id));
-    }
-    review.append(reviewLabel,node("small",reason,"class-follow-up"));
-    tr.append(heading,node("td",summary.complete+" of "+summary.assigned),knowledge,
-      node("td",summary.skill+" of "+summary.assigned+" observed"),hours,review);
-    return tr;
+      const review=node("button",follow,"btn");
+      review.type="button";
+      review.setAttribute("aria-label","Review questions for "+summary.subject.title);
+      review.addEventListener("click",()=>openClassBreakdown(summary.subject.id));
+      action.append(review);
+    }else action.append(node("span",follow,"cohort-state "+style));
+    if(reason)action.append(node("small",reason));
+    item.append(heading,cohortProgress("Records complete",summary.complete,summary.assigned),classEvidence(summary),action);
+    return item;
   }));
-  showClassBreakdown(visible.find(summary=>summary.subject.id===classFocusId));
+  showClassBreakdown(matches.find(summary=>summary.subject.id===classFocusId));
 }
 
-
 let questionFocusIndex=null;
+let showAllQuestions=false;
 
 function drawQuestionReview(summary){
   const items=checkItems(summary.subject);
   const total=summary.attempted;
   $("question-review-count").textContent=total
-    ?total+" of "+summary.assigned+" apprentices submitted a first check. These sample responses stay visible after retakes."
+    ?total+" of "+summary.assigned+" apprentices submitted a first check."
     :"First-check results will appear after an apprentice submits the example quiz.";
   $("question-review-layout").hidden=!total;
   if(!total)return;
@@ -1207,16 +1279,27 @@ function drawQuestionReview(summary){
     const missed=answers.filter(answer=>answer.choice!==0);
     return {item,index,missed,total:answers.length};
   }).sort((a,b)=>b.missed.length-a.missed.length||a.index-b.index);
-  const selectedQuestion=questions.find(question=>question.index===questionFocusIndex)||questions[0];
+  const missedQuestions=questions.filter(question=>question.missed.length);
+  const priority=missedQuestions.length?missedQuestions:questions.slice(0,1);
+  const visible=showAllQuestions?questions:priority;
+  const more=$("question-show-more");
+  more.hidden=priority.length===questions.length;
+  more.textContent=showAllQuestions?"Show fewer questions":"Show all "+questions.length+" questions";
+  more.setAttribute("aria-expanded",String(showAllQuestions));
+  const selectedQuestion=visible.find(question=>question.index===questionFocusIndex)||visible[0];
   questionFocusIndex=selectedQuestion.index;
-  $("question-options").replaceChildren(...questions.map(question=>{
+  $("question-options").replaceChildren(...visible.map(question=>{
     const li=node("li");
     const button=node("button");
     button.type="button";
     button.dataset.questionIndex=question.index;
     button.setAttribute("aria-pressed",String(question.index===questionFocusIndex));
+    const bar=node("progress");
+    bar.max=question.total;
+    bar.value=question.missed.length;
+    bar.setAttribute("aria-hidden","true");
     button.append(node("span","Q"+(question.index+1)+" · "+question.item[0]),
-      node("small",question.missed.length+" of "+question.total+" missed"));
+      node("small",question.missed.length+" of "+question.total+" missed"),bar);
     button.addEventListener("click",()=>{
       questionFocusIndex=question.index;
       drawQuestionReview(summary);
@@ -1246,11 +1329,14 @@ function showClassBreakdown(summary){
   $("class-breakdown-title").textContent=summary.subject.title;
   $("class-breakdown-context").textContent=years[summary.subject.year-1].name+" · Due "+shortDate(summary.due)+
     " · "+summary.complete+" of "+summary.assigned+" apprentice records complete";
-  const ratio=summary.attempted?summary.firstMisses+" of "+summary.attempted+" first checks missed. ":"No first checks recorded. ";
-  const guidance=summary.flagged
-    ?"Select a question below to see the responses and a proposed lesson change."
-    :"Use the individual gaps below to choose the next follow-up.";
-  $("class-review-note").textContent=ratio+guidance;
+  $("class-evidence-detail").replaceChildren(classEvidence(summary));
+  const notes=[];
+  if(summary.attempted)notes.push(summary.firstMisses+" of "+summary.attempted+" first checks missed");
+  if(summary.retries)notes.push(summary.retries+" "+(summary.retries===1?"retry":"retries"));
+  if(summary.unattempted)notes.push(summary.unattempted+" not started");
+  if(summary.pending)notes.push(summary.pending+" pending mentor");
+  if(summary.returned)notes.push(summary.returned+" returned");
+  $("class-review-note").textContent=notes.join(" · ")||"All first checks passed.";
   drawQuestionReview(summary);
   $("class-learner-list").replaceChildren(...summary.learners.slice()
     .sort((a,b)=>b.gaps.length-a.gaps.length||a.person.name.localeCompare(b.person.name))
@@ -1414,12 +1500,30 @@ $("cohort-search").addEventListener("input",drawCohort);
 $("cohort-year").addEventListener("change",drawCohort);
 $("cohort-status").addEventListener("change",drawCohort);
 for(const control of cohortViews)control.addEventListener("click",()=>setCohortView(control.dataset.cohortView));
+for(const button of cohortMetrics)button.addEventListener("click",()=>{
+  const filter=button.dataset.cohortMetric;
+  if(filter==="lesson"){
+    $("class-status").value="lesson";
+    setCohortView("classes");
+  }else{
+    $("cohort-status").value=filter;
+    setCohortView("apprentices");
+  }
+});
+$("question-show-more").addEventListener("click",()=>{
+  showAllQuestions=!showAllQuestions;
+  drawCohort();
+});
+$("class-show-more").addEventListener("click",()=>{
+  showAllClasses=!showAllClasses;
+  drawCohort();
+});
 $("class-search").addEventListener("input",drawCohort);
 $("class-status").addEventListener("change",drawCohort);
 $("class-breakdown-close").addEventListener("click",()=>{
   const row=classFocusId;
   classFocusId=null;
-  drawClassCohort($("cohort-year").value);
+  drawCohort();
   (document.querySelector('[data-class-row="'+row+'"]')||cohortViews[1]).focus();
 });
 $("trace-person").addEventListener("change",event=>{
