@@ -1669,6 +1669,10 @@ function drawCommitteeItems(records){
 chooseYear(currentYear);
 drawBlueprint();
 drawTrace();
+if(new URLSearchParams(location.search).get("view")==="lessons-to-review"){
+  $("class-status").value="lesson";
+  setCohortView("classes");
+}
 </script>
 </body>
 </html>
