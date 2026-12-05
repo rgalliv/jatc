@@ -335,6 +335,60 @@ dialog::backdrop{background:#101f27a6}
 @media(max-width:740px){.question-review-layout{grid-template-columns:minmax(0,1fr)}}
 .question-flag{border:1px solid #cd9e8c;cursor:pointer}
 .question-flag:hover{text-decoration:underline}
+
+/* Supplemental classroom resources for the JATC walkthrough. */
+#training-library{background:#ecf3f1;color:#153139;scroll-margin-top:75px}
+#training-library h2{font-size:clamp(2rem,5vw,3.8rem);line-height:1.05;letter-spacing:-.045em;margin:.24em 0}
+#training-library h3{letter-spacing:-.02em}
+.library-lead{max-width:70ch}
+.library-flow,.library-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0}
+.library-flow>div{background:#163740;color:#f5f8f7;padding:16px 18px;border-top:4px solid #e9b66a;min-width:0}
+.library-flow span,.library-tag{color:#3d5b62;font-size:.74rem;font-weight:750;letter-spacing:.07em}
+.library-flow span{display:block;color:#ffce8b}.library-flow b,.library-flow small{display:block;margin-top:6px}
+.library-controls{display:flex;gap:14px;align-items:end;flex-wrap:wrap}
+.library-field{display:grid;gap:4px;font-weight:680}
+.library-controls input,.library-controls select{font:inherit;width:100%;color:#153139;background:#fff;padding:.53rem .7rem;min-height:44px;border:1px solid #6a8687;border-radius:5px}
+#library-count{margin:.7rem 0;color:#3c595c}
+.library-cards{margin-top:8px}.library-cards article{min-width:0;background:#fff;border:1px solid #aec3c0;padding:16px;display:flex;flex-direction:column;align-items:flex-start}
+.library-cards article[hidden]{display:none}.library-cards article>p{line-height:1.48;margin:.45rem 0 .8rem}
+.library-cards article h3{margin:.2rem 0}.library-cards details{margin-top:.8rem;font-size:.88rem}.library-cards details p{margin:.45rem 0}
+.library-cards .btn{margin-top:auto}.library-cards summary{cursor:pointer;font-weight:700}
+.library-photo{display:block;width:100%;height:142px;object-fit:cover;border-radius:4px}
+.library-pilot{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;border:1px solid #a6bdb9;background:#f7faf9;padding:17px;margin-top:18px}
+.library-pilot h3{margin:.4rem 0}.library-pilot p,.library-note{margin:.45rem 0}.library-note{border-left:3px solid #7f694d;padding:8px 12px;font-size:.85rem}
+@media(max-width:740px){.library-flow,.library-cards,.library-pilot{grid-template-columns:1fr}.library-field{width:100%}}
+#training-clips{scroll-margin-top:98px}
+@media(max-width:740px){#training-library,#training-clips{scroll-margin-top:115px}}
+
+/* Board walkthrough. The summary reads the same fictional record as the dashboard. */
+.hero-inner{padding-block:48px 54px}
+.hero h1{max-width:790px;font-size:clamp(42px,5.25vw,76px)}
+.hero .eyebrow{font-size:12px}
+.hero-shortcuts{display:flex;flex-wrap:wrap;gap:8px 19px;margin-top:13px;font-size:14px}
+.hero-shortcuts a{color:#f7f3ed;text-decoration-color:#f7f3eda0;text-underline-offset:4px;font-weight:680}
+.hero-shortcuts a:hover{text-decoration-color:#fff}
+.board-walkthrough{background:#eaf0ed;scroll-margin-top:82px}
+.board-walkthrough .intro p:not(.eyebrow){max-width:76ch}
+.board-flow{display:grid;grid-template-columns:1fr 1fr 1.05fr;gap:13px;align-items:stretch}
+.board-card{min-width:0;display:flex;flex-direction:column;background:#fff;border:1px solid #b6c7c4;border-radius:6px;overflow:hidden}
+.board-card>img{width:100%;height:142px;object-fit:cover;display:block}
+.board-card-body{display:flex;flex:1;flex-direction:column;align-items:flex-start;padding:15px 17px}
+.board-card h3{font-size:clamp(20px,2vw,26px);letter-spacing:-.04em;line-height:1.12;margin:3px 0 8px}
+.board-card p:not(.eyebrow){font-size:14px;line-height:1.48;margin:0 0 13px}
+.board-card .btn{margin-top:auto}
+.board-record{background:#183844;border-color:#183844;color:#eff7f4}
+.board-record .eyebrow{color:#ffd29a}
+.board-record .board-card-body>p:not(.eyebrow){color:#d7e8e7}
+.board-evidence{display:grid;gap:0;align-self:stretch;margin:0 0 14px}
+.board-evidence>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;align-items:baseline;padding:8px 0;border-top:1px solid #4d6974}
+.board-evidence dt{font-size:13px;color:#d7e8e7}
+.board-evidence dd{margin:0;text-align:right;font-size:13px;font-weight:730;color:#fff;overflow-wrap:anywhere}
+.board-ownership{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 24px;border-top:1px solid #b6c7c4;margin-top:19px;padding-top:13px}
+.board-ownership h3{margin:0 0 4px;font-size:16px;color:#173746}
+.board-ownership p{margin:0;color:#38545b;font-size:14px;line-height:1.5}
+#example-verification{scroll-margin-top:90px}
+@media(max-width:920px){.board-evidence>div{grid-template-columns:1fr;gap:2px}.board-evidence dd{text-align:left}}
+@media(max-width:760px){.board-walkthrough,#example-verification{scroll-margin-top:124px}.board-flow,.board-ownership{grid-template-columns:1fr}.board-evidence>div{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.board-evidence dd{text-align:right}}
 </style>
 </head>
 <body>
@@ -350,20 +404,71 @@ dialog::backdrop{background:#101f27a6}
     <img data-image="steel" alt="" fetchpriority="high">
     <div class="wrap hero-inner">
       <p class="eyebrow">Joint Apprenticeship and Training Committee</p>
-      <h1 id="home-title">See each apprentice’s<br>progress.</h1>
-      <p>Connect classroom instruction, shop practice, and paid jobsite hours. Give instructors, mentors, and the committee a clear view of what an apprentice has demonstrated and what still needs review.</p>
+      <h1 id="home-title">From online lesson<br>to shop sign-off.</h1>
+      <p>Your JATC sets the curriculum and decides what counts. See who needs support before the next apprentice review.</p>
       <div class="actions">
-        <a class="btn primary" href="#program">Explore the program <span aria-hidden="true">↓</span></a>
+        <a class="btn primary" href="#apprentice-walkthrough">Follow one apprentice <span aria-hidden="true">↓</span></a>
         <a class="btn" href="#portal">See the cohort dashboard</a>
+      </div>
+      <div class="hero-shortcuts">
+        <a href="#program">Explore the program</a>
+        <a href="#training-library">Browse the training library</a>
       </div>
     </div>
   </section>
 <nav class="meeting-bar" aria-label="Meeting walkthrough"><div class="wrap">
-  <strong>Meeting walkthrough</strong><a href="#home">Home</a><a href="#program">Three-year program</a><a href="#lesson">Sample lesson</a><a href="#portal">Cohort dashboard</a><a href="#opportunity">What improves</a><a href="#lesson-plans">Lesson plans</a>
+  <strong>Meeting walkthrough</strong><a href="#home">Home</a><a href="#apprentice-walkthrough">Apprentice walkthrough</a><a href="#program">Three-year program</a><a href="#lesson">Sample lesson</a><a href="#training-library">Training library</a><a href="#portal">Cohort dashboard</a><a href="#opportunity">What improves</a><a href="#lesson-plans">Lesson plans</a>
 </div></nav>
+  <section id="apprentice-walkthrough" class="section board-walkthrough" aria-labelledby="walkthrough-title">
+    <div class="wrap">
+      <header class="intro"><div>
+        <p class="eyebrow">Board walkthrough</p>
+        <h2 id="walkthrough-title">Follow Maya through one class.</h2>
+        <p>Maya Reyes is a fictional first-year apprentice. Follow her through Rigging and Cranes I, from an online knowledge check to an in-person skill observation.</p>
+      </div></header>
+      <div class="board-flow">
+        <article class="board-card">
+          <img data-image="brief" alt="" loading="lazy">
+          <div class="board-card-body">
+            <p class="eyebrow">Online learning</p>
+            <h3>Learn the material</h3>
+            <p>Maya compares two equipment IDs in a sample lesson. Her scored knowledge check goes into her class record so the instructor can see what she understood and where she needs help.</p>
+            <a class="btn primary" id="walkthrough-lesson" href="#lesson">Open Maya’s sample lesson</a>
+          </div>
+        </article>
+        <article class="board-card">
+          <img data-image="rig" alt="" loading="lazy">
+          <div class="board-card-body">
+            <p class="eyebrow">In-person verification</p>
+            <h3>Show the skill</h3>
+            <p>At the training center, the evaluator watches Maya identify the assigned gear and document her findings. The evaluator records the observation against the JATC’s criteria.</p>
+            <a class="btn" id="walkthrough-skill" href="#example-verification">Open Maya’s skill sign-off</a>
+          </div>
+        </article>
+        <article class="board-card board-record">
+          <div class="board-card-body">
+            <p class="eyebrow">What the committee sees</p>
+            <h3>Maya Reyes</h3>
+            <p>Year One · Rigging and Cranes I</p>
+            <dl class="board-evidence">
+              <div><dt>Knowledge check</dt><dd id="walkthrough-knowledge"></dd></div>
+              <div><dt>In-person skill</dt><dd id="walkthrough-observation"></dd></div>
+              <div><dt>Accepted instruction</dt><dd id="walkthrough-instruction"></dd></div>
+              <div><dt>Jobsite hours</dt><dd id="walkthrough-hours"></dd></div>
+            </dl>
+            <a class="btn" id="walkthrough-record" href="#apprentice-record">Open Maya’s full record</a>
+          </div>
+        </article>
+      </div>
+      <div class="board-ownership">
+        <div><h3>The JATC owns the program</h3><p>Your committee decides what to teach, how to assess it, who can sign off skills, and how training and jobsite hours count.</p></div>
+        <div><h3>What this demo borrows</h3><p>The lesson format draws on CraneQualified. The records follow the MSC Workforce workflow. The topics and course sequence are examples from our training experience for your review.</p></div>
+      </div>
+    </div>
+  </section>
   <section id="program" class="section" aria-labelledby="program-title">
     <div class="wrap">
-      <header class="intro"><div><h2 id="program-title">The three-year pathway</h2><p>Choose a year to see the proposed classes, shop practice and jobsite work.</p></div></header>
+      <header class="intro"><div><h2 id="program-title">The three-year pathway</h2><p>These example courses show how a three-year map could look. The JATC would supply its own classes, sequence and training requirements.</p></div></header>
       <div class="progression" id="year-controls" aria-label="Apprenticeship years"></div>
       <div class="catalog-head"><div><h3 id="year-title" tabindex="-1"></h3><p id="year-description"></p></div></div>
       <div class="course-grid" id="course-grid"></div>
@@ -482,6 +587,52 @@ dialog::backdrop{background:#101f27a6}
       <div class="actions"><a class="btn primary" href="#portal">Continue to apprentice tracking →</a><a class="btn" href="#drawing-lab">Try the blueprint exercise</a></div>
     </div>
   </section>
+  <section id="training-library" class="section" aria-labelledby="supplemental-title">
+  <div class="wrap">
+    <p class="eyebrow">Training library</p>
+    <h2 id="supplemental-title">Your class. More ways to teach it.</h2>
+    <p class="library-lead">Keep the JATC’s curriculum and hands-on instruction. Give an instructor a short video, a discussion prompt, and a way to see what apprentices still need to practice.</p>
+    <div class="library-flow" aria-label="Classroom support sequence">
+      <div><span>SHOW</span><b>Play a short clip</b><small>Use a JATC-approved video with a lesson you already teach.</small></div>
+      <div><span>DISCUSS</span><b>Ask what they saw</b><small>Pause and have apprentices explain the decision in their own words.</small></div>
+      <div><span>OBSERVE</span><b>Watch them do it</b><small>The instructor evaluates the skill separately from video viewing.</small></div>
+    </div>
+    <div class="library-controls">
+      <div class="library-field"><label for="library-search">Find a teaching aid</label><input type="search" id="library-search" placeholder="Search: connection, rigging, blueprint"></div>
+      <div class="library-field"><label for="library-filter">Type</label><select id="library-filter"><option value="all">All resources</option><option value="film">Video and discussion</option><option value="lab">Interactive exercise</option></select></div>
+    </div>
+    <p id="library-count" role="status">3 teaching aids</p>
+    <div class="library-cards">
+      <article data-library-type="film">
+        <img class="library-photo" data-image="steel" alt="" loading="lazy" decoding="async">
+        <p class="library-tag">VIDEO + DISCUSSION · 1:27</p><h3>Double connections</h3>
+        <p>Pair the clip with the existing Structural Erection II connection lesson.</p>
+        <button type="button" class="btn primary" data-library-clip="sr04">Play Double connections</button>
+        <details><summary>Instructor discussion prompt</summary><p>What does the crew need to verify before continuing? Ask each apprentice to point to the relevant document and explain whom they would involve if the documents do not match.</p></details>
+      </article>
+      <article data-library-type="film">
+        <img class="library-photo" data-image="bolts" alt="" loading="lazy" decoding="async">
+        <p class="library-tag">VIDEO + SHOP PRACTICE · 3:59</p><h3>Calibrated wrench</h3>
+        <p>Pair the source-specific example with the JATC’s bolts and connections shop station.</p>
+        <button type="button" class="btn primary" data-library-clip="iw18">Play Calibrated wrench</button>
+        <details><summary>Instructor discussion prompt</summary><p>What would you need to check before using this example with our equipment and our class? Have the instructor approve the setup and observe the task separately.</p></details>
+      </article>
+      <article data-library-type="lab">
+        <img class="library-photo" data-image="draw" alt="" loading="lazy" decoding="async">
+        <p class="library-tag">INTERACTIVE EXERCISE</p><h3>Blueprint revision check</h3>
+        <p>Use the existing A/B drawing lab. Ask the apprentice to point to B-12 and show which revision and detail support the answer.</p>
+        <a class="btn primary" href="#drawing-lab">Open the drawing exercise</a>
+        <details><summary>What the instructor observes</summary><p>Can the apprentice find the revision, select the right detail and explain the choice? Use the JATC’s approved rubric. This aid creates no record by itself.</p></details>
+      </article>
+    </div>
+    <div class="library-pilot">
+      <div><p class="library-tag">Suggested first pilot</p><h3>Try one teaching aid in an existing class.</h3><p>Let the instructor choose where the clip fits. Ask what was easier to demonstrate, what students still missed, and whether the aid is worth using again.</p>
+      <p><strong>Possible next aid:</strong> a short crane and rigging clip that pauses for an instructor-led compare-the-records exercise. Prototype the script first; the JATC approves it before filming or assigning it.</p></div>
+      <div><strong>Committee decisions</strong><ul><li>Which class or shop station should go first?</li><li>Who approves objectives, terminology, media and any later Spanish version?</li><li>What does a mentor observe, and what stays in the JATC’s existing record system?</li></ul><a href="#portal">See the fictional cohort dashboard →</a></div>
+    </div>
+    <p class="library-note">Supplemental preview only. The lesson pairings are proposals for committee review. Opening a resource leaves the fictional apprentice record unchanged.</p>
+  </div>
+  </section>
   <section id="drawing-lab" class="section workshop" aria-labelledby="drawing-title">
     <div class="wrap">
       <header class="intro"><div><p class="eyebrow">Optional classroom exercise · Year One</p><h2 id="drawing-title" tabindex="-1">Read an ironwork framing plan.</h2><p>Follow a member from the framing plan to its connection detail and the same beam in an isometric view. The exercise uses DrawIQ’s sheet, revision and markup workflow as a reference.</p></div></header>
@@ -521,7 +672,7 @@ dialog::backdrop{background:#101f27a6}
   </section>
   <section id="portal" class="section trace" aria-labelledby="portal-title">
     <div class="wrap">
-      <header class="intro"><div><p class="eyebrow">For the apprenticeship committee</p><h2 id="portal-title" tabindex="-1">JATC Cohort Dashboard</h2><p>See who’s behind, which classes are getting stuck, and where to open the evidence.</p></div></header>
+      <header class="intro"><div><p class="eyebrow">For the apprenticeship committee</p><h2 id="portal-title" tabindex="-1">JATC Cohort Dashboard</h2><p>See who needs support, where the class is getting stuck, and which instructor or mentor can follow up.</p></div></header>
       <section class="cohort-dashboard" aria-label="Fictional cohort progress">
         <div class="cohort-view-switch" role="group" aria-label="Dashboard view">
           <button type="button" class="btn" data-cohort-view="apprentices" aria-pressed="true" aria-controls="apprentices-panel">Apprentices</button>
@@ -601,7 +752,7 @@ dialog::backdrop{background:#101f27a6}
         <a class="btn" href="#portal" id="back-to-cohort">↑ Back to cohort dashboard</a>
       </div>
       <article class="portal-frame">
-        <header class="portal-head"><strong>MSC Workforce · Apprenticeship</strong><span class="portal-label">Fictional record walkthrough</span></header>
+        <header class="portal-head"><strong>JATC · Apprenticeship record</strong><span class="portal-label">Fictional record walkthrough</span></header>
         <div class="portal-body">
           <div class="portal-context">
             <div><h3 tabindex="-1" id="trace-title"></h3><p id="trace-context"></p></div>
@@ -629,8 +780,8 @@ dialog::backdrop{background:#101f27a6}
               <div><p class="role">Apprentice · Assigned classes</p><h3>Complete the lesson knowledge check</h3><p id="knowledge-detail"></p><a class="record-link" href="https://mscworkforceportal.com/apprenticeship" target="_blank" rel="noopener">Open Apprenticeship → Assigned classes ↗</a></div>
               <div class="record-actions"><button type="button" class="btn" id="miss">Try an 80% attempt</button><button type="button" class="btn primary" id="pass">Save 100% result</button></div>
             </section>
-            <section class="record">
-              <div><p class="role">Authorized evaluator · Company Manager workspace</p><h3>Review an observed skill</h3><p id="skill-detail"></p><a class="record-link" href="https://mscworkforceportal.com/?secure=1&amp;member=manager" target="_blank" rel="noopener">Open Company Manager → Field assessment ↗</a></div>
+            <section class="record" id="example-verification">
+              <div><p class="role">Authorized evaluator · In-person verification</p><h3 id="example-verification-title" tabindex="-1">Review an observed skill</h3><p id="skill-detail"></p><a class="record-link" href="https://mscworkforceportal.com/?secure=1&amp;member=manager" target="_blank" rel="noopener">Open Company Manager → Field assessment ↗</a></div>
               <div class="record-actions"><button type="button" class="btn" id="observe" disabled>Record demo observation</button></div>
             </section>
             <section class="record">
@@ -647,7 +798,7 @@ dialog::backdrop{background:#101f27a6}
             <p>Follow up on each record with the apprentice, evaluator, sponsor or mentor.</p>
             <ul id="committee-items"></ul>
           </aside>
-          <div class="portal-guides"><a class="btn primary" href="https://mscworkforceportal.com/apprenticeship" target="_blank" rel="noopener">Open the live portal ↗</a><button type="button" class="btn" id="reset">Reset demo records</button></div>
+          <div class="portal-guides"><a class="btn primary" href="https://mscworkforceportal.com/apprenticeship" target="_blank" rel="noopener">See the MSC Workforce reference portal ↗</a><button type="button" class="btn" id="reset">Reset demo records</button></div>
           <p class="fine">This JATC presentation uses fictional classes and example records. Live links open the existing MSC Workforce workspace for authorized users.</p>
         </div>
       </article>
@@ -662,7 +813,7 @@ dialog::backdrop{background:#101f27a6}
         <article><h3>Give reviewers clear handoffs</h3><p>The evaluator documents the observed skill. The assigned mentor reviews jobsite hours and can return entries that need clarification.</p></article>
         <article><h3>Review progress with the evidence</h3><p>Start with outstanding checks, unsigned skills and pending hours. Follow each exception back to the class, evaluator or work entry.</p></article>
       </div>
-      <div class="committee-close"><strong>One record structure, adaptable by trade</strong><p>Keep each sponsor’s courses, work-process categories, credit rules and evaluator authority. Reuse the flow of assigned learning, scored checks, observed work and reviewed hours across trades.</p></div>
+      <div class="committee-close"><strong>Follow up before an apprentice falls further behind</strong><p>Use the outstanding record to choose the next conversation. The instructor can help with a missed lesson or arrange a shop observation. The mentor can resolve an hours entry. The committee can see the follow-up at its next review.</p></div>
       <section class="plan-review" id="lesson-plans" aria-labelledby="lesson-plan-title">
         <h3 id="lesson-plan-title">Improve the lesson plan with apprentice evidence.</h3>
         <p>Fictional instructor review for <strong>Trade Math and Blueprint Reading I</strong>. <span id="plan-first-checks"></span></p>
@@ -1187,15 +1338,28 @@ function showClass(subject,button){
   $("trace-class").classList.toggle("primary",subject!==lessonSubject&&subject!==drawingSubject);
   classDialog.showModal();
 }
+const walkthroughPerson=cohortPeople.find(person=>person.id==="maya");
+const knowledgeStatus=record=>record.score===100?"100% · Complete":record.score===80?"80% · Retry":"Due";
+const skillStatus=record=>record.observed?"Observed · Verified":"Awaiting review";
+
+function drawWalkthrough(){
+  const record=recordsFor(walkthroughPerson,lessonSubject);
+  $("walkthrough-knowledge").textContent=knowledgeStatus(record);
+  $("walkthrough-observation").textContent=skillStatus(record);
+  $("walkthrough-instruction").textContent=record.ri+" h accepted";
+  $("walkthrough-hours").textContent=record.ojl==="pending"?record.hours+" h pending mentor":
+    record.ojl==="returned"?"Returned for correction":(record.ojl==="approved"?record.hours:0)+" h approved";
+}
+
 function drawTrace(){
   const records=demo();
   $("trace-select").value=selected.id;
   $("trace-title").textContent=selected.title;
   $("apprentice-record-title").textContent=selectedPerson.name+" · Apprentice record";
   $("trace-context").textContent=years[selectedPerson.year-1].name+" · Assigned class · Due "+shortDate(classDue.get(selected.id));
-  $("knowledge").textContent=records.score===100?"100% · Complete":records.score===80?"80% · Retry":"Due";
+  $("knowledge").textContent=knowledgeStatus(records);
   $("learning-time").textContent=records.minutes+" min";
-  $("skill").textContent=records.observed?"Observed · Verified":"Awaiting review";
+  $("skill").textContent=skillStatus(records);
   $("ri").textContent=records.ri+" h";
   $("ojl").textContent=(records.ojl==="approved"?records.hours:0)+" h";
   $("knowledge-detail").textContent=selected.knowledge+(records.minutes?" The player recorded "+records.minutes+" minutes of learning activity in this example.":" This example has no player activity recorded yet.");
@@ -1215,6 +1379,7 @@ function drawTrace(){
   drawCommitteeItems(records);
   drawRecordProgress(records);
   drawAssignedClasses();
+  drawWalkthrough();
   drawCohort();
 }
 function update(message,control){
@@ -1324,6 +1489,22 @@ $("preview-class-lesson").addEventListener("click",()=>{
   showLessonScreen(0);
   $("lesson-title").focus();
 });
+$("walkthrough-lesson").addEventListener("click",event=>{
+  event.preventDefault();
+  openPerson(walkthroughPerson,lessonSubject,false);
+  location.hash="lesson";
+  showLessonScreen(0);
+});
+$("walkthrough-skill").addEventListener("click",event=>{
+  event.preventDefault();
+  openPerson(walkthroughPerson,lessonSubject,false);
+  location.hash="example-verification";
+  $("example-verification-title").focus({preventScroll:true});
+});
+$("walkthrough-record").addEventListener("click",event=>{
+  event.preventDefault();
+  openPerson(walkthroughPerson,lessonSubject);
+});
 $("lesson-to-record").addEventListener("click",()=>{
   selectClass(lessonSubject);
   $("apprentice-record-title").focus();
@@ -1348,6 +1529,33 @@ for(const button of document.querySelectorAll("[data-play-clip]")){
     player.play().then(()=>{status.textContent="";player.focus();}).catch(()=>{
       if(!player.error)status.textContent="Use the video controls to start playback.";
     });
+  });
+}
+const librarySearch=$("library-search");
+const libraryFilter=$("library-filter");
+const libraryCards=[...$("training-library").querySelectorAll("[data-library-type]")];
+function filterLibrary(){
+  const search=librarySearch.value.toLowerCase().trim();
+  const words=search?search.split(/\s+/):[];
+  const visible=libraryCards.filter(card=>{
+    const matchesType=libraryFilter.value==="all"||card.dataset.libraryType===libraryFilter.value;
+    return matchesType&&words.every(word=>card.textContent.toLowerCase().includes(word));
+  });
+  for(const card of libraryCards)card.hidden=!visible.includes(card);
+  $("library-count").textContent=visible.length
+    ?visible.length+" teaching "+(visible.length===1?"aid":"aids")
+    :"No matches. Try another search or choose All resources.";
+}
+librarySearch.addEventListener("input",filterLibrary);
+libraryFilter.addEventListener("change",filterLibrary);
+
+for(const button of $("training-library").querySelectorAll("[data-library-clip]")){
+  button.addEventListener("click",()=>{
+    const play=document.querySelector('[data-play-clip="'+button.dataset.libraryClip+'"]');
+    $("training-clips").open=true;
+    location.hash="training-clips";
+    play.focus({preventScroll:true});
+    play.click();
   });
 }
 $("training-clips").addEventListener("toggle",event=>{
